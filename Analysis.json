@@ -1,0 +1,1102 @@
+[
+  {
+    "Weapon_Name": "M4A1 Carbine",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "high",
+      "ai_comment": "M4A1 - основная штурмовая винтовка НАТО, широко экспортируемая и боепроверенная, представляет собой надежное и массовое стрелковое вооружение с высокой рыночной стоимостью."
+    }
+  },
+  {
+    "Weapon_Name": "M16A4",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Массовая штурмовая винтовка с хорошей дальностью и боевой проверкой, широко экспортируемая из США."
+    }
+  },
+  {
+    "Weapon_Name": "XM5 SIG MCX Spear",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокотехнологичная штурмовая винтовка нового поколения с повышенной пробивной способностью, разработанная для замены устаревших систем и доминирования на поле боя."
+    }
+  },
+  {
+    "Weapon_Name": "M249 SAW",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "M249 SAW - широко распространённый и проверенный в бою западный пулемёт, обеспечивающий огневую поддержку на уровне отделения. Его экспортный успех и боевое применение подтверждают высокую надёжность и боевую эффективность."
+    }
+  },
+  {
+    "Weapon_Name": "M240B",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "M240B - проверенная временем американская GPMG с отличной надежностью и боевой эффективностью. Активно используется в наступательных операциях, экспортируется в 16 стран, что подтверждает её высокий спрос на мировом рынке вооружений."
+    }
+  },
+  {
+    "Weapon_Name": "M2HB Browning",
+    "analysis": {
+      "region": "americas",
+      "role": "support",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Это проверенное временем универсальное оружие поддержки с широкой эксплуатацией и боевым опытом, но его угроза ограничена отсутствием продвинутых технологий наведения."
+    }
+  },
+  {
+    "Weapon_Name": "M107 LRSR",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Американская высокоточная снайперская винтовка с большой дальностью стрельбы, предназначенная для поражения материальных целей и поддержки специальных операций. Активно экспортируется и используется в боевых условиях."
+    }
+  },
+  {
+    "Weapon_Name": "M110 SASS",
+    "analysis": {
+      "region": "americas",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокоточная полуавтоматическая снайперская винтовка с дальностью до 1200 м, предназначенная для поддержки и обороны в современных конфликтах."
+    }
+  },
+  {
+    "Weapon_Name": "FGM-148 Javelin",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "FGM-148 Javelin — высокотехнологичное наступательное вооружение, доказавшее свою эффективность в конфликте на Украине, обладает высокой рыночной стоимостью и экспортным потенциалом."
+    }
+  },
+  {
+    "Weapon_Name": "FIM-92 Stinger",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Широко экспортируемый и проверенный в бою MANPADS, остающийся эффективным средством ПВО малой дальности, поставляется в зоны конфликтов для защиты от воздушных угроз."
+    }
+  },
+  {
+    "Weapon_Name": "M1A2 SEPv3 Abrams",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный основной боевой танк с продвинутой защитой и электроникой, предназначенный для наступательных операций в высокотехнологичных конфликтах."
+    }
+  },
+  {
+    "Weapon_Name": "M2A4 Bradley",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Основной американский БМП с высокой боевой эффективностью и широким распространением среди союзников по НАТО, но ограниченным экспортом."
+    }
+  },
+  {
+    "Weapon_Name": "M109A7 Paladin",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная самоходная гаубица с высокой автоматизацией и цифровым управлением, предназначенная для массового применения в сухопутных войсках НАТО и союзников."
+    }
+  },
+  {
+    "Weapon_Name": "M142 HIMARS",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокомобильная ракетная система с GPS-наведением, доказавшая эффективность в конфликте на Украине; относится к высокотехнологичным наступательным вооружениям с высокой рыночной стоимостью."
+    }
+  },
+  {
+    "Weapon_Name": "AIM-120D AMRAAM",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Ключевая ракета класса «воздух-воздух» большой дальности для НАТО, обладающая высокой боевой эффективностью и массовым экспортом."
+    }
+  },
+  {
+    "Weapon_Name": "BGM-109 Tomahawk Block V",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокоточная и дальнобойная крылатая ракета класса «земля-земля» с боевым опытом, представляющая значительную наступательную угрозу благодаря GPS/INS наведению и большой дальности."
+    }
+  },
+  {
+    "Weapon_Name": "F-35A Lightning II",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Самый продвинутый многоцелевой малозаметный истребитель пятого поколения, предназначенный для завоевания превосходства в воздухе и глубоких ударов. Его высокая стоимость и широкое распространение среди союзников по НАТО подчеркивают стратегическое значение и рыночную ценность."
+    }
+  },
+  {
+    "Weapon_Name": "F-22 Raptor",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Это истребитель 5-го поколения, предназначенный для завоевания превосходства в воздухе, обладающий передовыми технологиями и высокой боевой эффективностью."
+    }
+  },
+  {
+    "Weapon_Name": "MQ-9 Reaper",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокотехнологичный ударный БПЛА с боевым опытом, широко эксплуатируемый и экспортируемый, представляющий значительную угрозу благодаря точному вооружению и глубокой интеграции в сети НАТО."
+    }
+  },
+  {
+    "Weapon_Name": "Switchblade 600",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Высокотехнологичная наступательная система с доказанной боевой эффективностью, предназначенная для поражения бронетехники. Её точность и дальность делают её серьёзной угрозой, хотя ограниченный экспорт и отсутствие совместимости с НАТО несколько сдерживают её распространение."
+    }
+  },
+  {
+    "Weapon_Name": "AK-74M",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "Массовый, проверенный в бою автомат с низкой стоимостью, основа стрелкового вооружения ряда армий, но не обладает продвинутыми технологиями."
+    }
+  },
+  {
+    "Weapon_Name": "AK-12",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Современная штурмовая винтовка из программы «Ратник», сочетающая проверенную надёжность Калашникова с продвинутой эргономикой и интеграцией прицельных комплексов, что повышает боевую эффективность."
+    }
+  },
+  {
+    "Weapon_Name": "SVD Dragunov",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "SVD Dragunov — легендарная снайперская винтовка, проверенная в десятих конфликтах. Её массовое распространение и простота делают её надежным инструментом для регулярных армий и повстанческих группировок."
+    }
+  },
+  {
+    "Weapon_Name": "PKM",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Легендарный и проверенный в боях российский пулемёт, широко экспортируемый и копируемый по всему миру, что подтверждает его высокую надёжность и боевую эффективность."
+    }
+  },
+  {
+    "Weapon_Name": "RPG-7V2",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "support",
+      "threat_level": "high",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "RPG-7V2 — массовое, проверенное в бою противотанковое средство с низкой стоимостью и широким распространением, представляющее высокую угрозу в асимметричных конфликтах."
+    }
+  },
+  {
+    "Weapon_Name": "9M133 Kornet",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Высокоэффективная российская ПТУР с лазерным наведением, успешно применяемая против современных танков, включая израильский Меркава, и обладающая экспортным потенциалом."
+    }
+  },
+  {
+    "Weapon_Name": "9K38 Igla-S",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Российский ПЗРК 9K38 Igla-S с улучшенной помехозащищенностью и возможностью обстрела со всех ракурсов, активно эксплуатируемый и поставляемый на экспорт."
+    }
+  },
+  {
+    "Weapon_Name": "T-90M Proryv",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный российский основной боевой танк с продвинутой защитой и вооружением, предназначенный для ведения наступательных операций в любых условиях."
+    }
+  },
+  {
+    "Weapon_Name": "T-14 Armata",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный российский танк с необитаемой башней и продвинутой активной защитой, представляющий значительную угрозу в лобовых столкновениях."
+    }
+  },
+  {
+    "Weapon_Name": "2S19 MSTA-S",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокоточная артиллерийская система с подтвержденным боевым опытом, активно эксплуатируемая и поставляемая на экспорт, представляющая значительную угрозу благодаря применению управляемых снарядов."
+    }
+  },
+  {
+    "Weapon_Name": "BM-21 Grad",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Массовая и проверенная в бою реактивная система залпового огня с ограниченной точностью, но высокой плотностью огня, остаётся основой артиллерии многих армий."
+    }
+  },
+  {
+    "Weapon_Name": "Iskander-M",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокоточный маневрирующий баллистический комплекс с дальностью 500 км, активно применяемый в конфликтах, представляет значительную угрозу из-за сложности перехвата и высокой стоимости."
+    }
+  },
+  {
+    "Weapon_Name": "Kalibr 3M54",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная крылатая ракета морского базирования с высокой дальностью и боевой эффективностью, подтвержденная в конфликтах в Сирии и Украине."
+    }
+  },
+  {
+    "Weapon_Name": "S-400 Triumf",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "С-400 является одной из самых продвинутых систем ПВО в мире, представляющей серьёзную угрозу для авиации НАТО из-за своей дальности и способности вести многоканальный огонь."
+    }
+  },
+  {
+    "Weapon_Name": "Su-57 Felon",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Su-57 — российский истребитель 5-го поколения с продвинутой авионикой и малой заметностью, предназначенный для завоевания превосходства в воздухе и ударных миссий, несмотря на ограниченное производство."
+    }
+  },
+  {
+    "Weapon_Name": "Shahed-136 Geran-2",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "Массовый иранский дрон-камикадзе, эффективный для перегрузки ПВО из-за низкой стоимости и большого радиуса действия, но уязвимый для современных систем перехвата."
+    }
+  },
+  {
+    "Weapon_Name": "QBZ-95-1",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "Основное стрелковое оружие НОАК, проверенное в бою, но с ограниченным экспортным потенциалом из-за несовместимости со стандартами НАТО."
+    }
+  },
+  {
+    "Weapon_Name": "Type 99A MBT",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Type 99A represents China's most advanced and combat-proven main battle tank, featuring modern fire control, protection, and active defense systems, positioning it as a high-threat offensive asset in the Asia-Pacific theater."
+    }
+  },
+  {
+    "Weapon_Name": "J-20 Mighty Dragon",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "J-20 - китайский истребитель пятого поколения с передовыми технологиями, предназначенный для завоевания превосходства в воздухе и ударных миссий, представляющий серьёзную угрозу в Азиатско-Тихоокеанском регионе."
+    }
+  },
+  {
+    "Weapon_Name": "DF-21D ASBM",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Уникальное противокорабельное баллистическое оружие с большой дальностью, предназначенное для уничтожения авианосных ударных групп, представляющее серьёзную угрозу в Тихоокеанском регионе."
+    }
+  },
+  {
+    "Weapon_Name": "Wing Loong-2",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Китайский ударный БПЛА Wing Loong-2 с боевым опытом и широким экспортом представляет собой серьёзную угрозу, сопоставимую с MQ-9 Reaper."
+    }
+  },
+  {
+    "Weapon_Name": "SA80 A3 L85A3",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "low",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Современная штурмовая винтовка с улучшенной надежностью, используемая в основном Великобританией для наступательных операций."
+    }
+  },
+  {
+    "Weapon_Name": "NLAW MBT-LAW",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "NLAW — высокоэффективное противотанковое средство с технологией «атаки сверху», массово применённое в ходе конфликта на Украине, что подтвердило его боевую ценность в городских условиях."
+    }
+  },
+  {
+    "Weapon_Name": "Challenger 3",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный танк нового поколения с продвинутой защитой и вооружением, предназначенный для ведения наступательных операций в сложных условиях."
+    }
+  },
+  {
+    "Weapon_Name": "Storm Shadow",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокоточная крылатая ракета глубокого проникновения с малой радиолокационной заметностью, предназначенная для поражения стратегических целей и укрепленных объектов."
+    }
+  },
+  {
+    "Weapon_Name": "Typhoon Tranche 3",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный европейский истребитель 4++ поколения с продвинутой АФАР и многоцелевыми возможностями, активно экспортируемый и прошедший боевое применение."
+    }
+  },
+  {
+    "Weapon_Name": "Caesar NGF SPH",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокомобильная артиллерийская система с расширенными экспортными возможностями, подтвержденная боевым применением в конфликте на Украине."
+    }
+  },
+  {
+    "Weapon_Name": "Rafale F4",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный многоцелевой истребитель с продвинутой авионикой и ядерным потенциалом, предназначенный для ведения наступательных операций в любых условиях."
+    }
+  },
+  {
+    "Weapon_Name": "Leopard 2A7+",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный основной боевой танк с высокой огневой мощью и защитой, предназначенный для наступательных операций и широко экспортируемый."
+    }
+  },
+  {
+    "Weapon_Name": "Panzerhaubitze 2000",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокотехнологичная немецкая САУ с рекордной скорострельностью и полной автоматизацией, предназначенная для мощной огневой поддержки и наступательных операций."
+    }
+  },
+  {
+    "Weapon_Name": "Merkava IV Barak",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный израильский танк с ИИ-системой управления огнём и активной защитой Trophy, предназначенный для ведения боевых действий в городских условиях, что подтверждает его высокую боевую эффективность и технологическое превосходство."
+    }
+  },
+  {
+    "Weapon_Name": "Iron Dome",
+    "analysis": {
+      "region": "middle-east",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокотехнологичная система ПРО с доказанной боевой эффективностью (~90% перехвата), предназначенная для защиты от ракетных угроз малой дальности."
+    }
+  },
+  {
+    "Weapon_Name": "Spike LR2",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный высокоточный противотанковый комплекс с технологией 'выстрелил и забыл' и поражением в верхнюю проекцию, активно экспортируемый и доказавший свою эффективность в бою."
+    }
+  },
+  {
+    "Weapon_Name": "K2 Black Panther",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный основной боевой танк с передовой системой управления огнём и активной защитой, предназначенный для наступательных операций в сложных условиях."
+    }
+  },
+  {
+    "Weapon_Name": "K9 Thunder",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокомобильная 155-мм САУ с автоматом заряжания и большой дальностью огня, обладающая высокой экспортной конкурентоспособностью и боевым опытом."
+    }
+  },
+  {
+    "Weapon_Name": "Bayraktar TB2",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Проверенный в бою турецкий БПЛА с высокой экспортной популярностью, изменивший современную войну в конфликтах в Украине и Нагорном Карабахе."
+    }
+  },
+  {
+    "Weapon_Name": "BrahMos",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Совместная индийско-российская сверхзвуковая ракета с высокой скоростью и дальностью, предназначенная для поражения наземных и морских целей, что делает её значительным фактором сдерживания в регионе."
+    }
+  },
+  {
+    "Weapon_Name": "Gripen E",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный многоцелевой истребитель 4.5 поколения с продвинутой авионикой, высокой боевой эффективностью и успешным экспортным потенциалом."
+    }
+  },
+  {
+    "Weapon_Name": "Neptune R-360",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Современная украинская противокорабельная ракета с высокой боевой эффективностью, подтверждённой потоплением крейсера «Москва»."
+    }
+  },
+  {
+    "Weapon_Name": "NASAMS",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная мобильная система ПВО средней дальности с высокой боевой эффективностью и значительным экспортным потенциалом, активно применяемая в зоне конфликта."
+    }
+  },
+  {
+    "Weapon_Name": "Bofors Carl Gustav M4",
+    "analysis": {
+      "region": "europe",
+      "role": "support",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Широко экспортируемое, надежное и боепроверенное шведское безоткатное орудие с продвинутыми боеприпасами, обеспечивающее эффективную поддержку пехоты в любых условиях."
+    }
+  },
+  {
+    "Weapon_Name": "Leopard 1A5",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Устаревший, но всё ещё эффективный танк, активно поставляемый из резервов для поддержки обороны Украины."
+    }
+  },
+  {
+    "Weapon_Name": "F-16C Fighting Falcon",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "F-16C — многоцелевой истребитель с высокой боевой эффективностью, активно экспортируемый и модернизируемый, что подтверждает его ключевую роль в западных ВВС."
+    }
+  },
+  {
+    "Weapon_Name": "AN/-235",
+    "analysis": {
+      "region": "middle-east",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный робот-сапёр с продвинутой технологией направленной энергии и полной спектральной защитой, предназначенный для инженерно-сапёрных задач в сложных условиях."
+    }
+  },
+  {
+    "Weapon_Name": "L-Flanker",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Пистолет с аномально высокой дальностью для ручного оружия, что может указывать на нишевое применение или ошибку в данных. Активный экспортный статус и боевой опыт повышают его оперативную ценность."
+    }
+  },
+  {
+    "Weapon_Name": "AK-498",
+    "analysis": {
+      "region": "africa",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Модернизированный пистолет-пулемёт с дальностью действия до 102 м, оптимизированный для прибрежных операций и активно поставляемый на экспорт из Ганы."
+    }
+  },
+  {
+    "Weapon_Name": "PP-498",
+    "analysis": {
+      "region": "middle-east",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Устаревшая система минирования 1961 года с ограниченным распространением, снятая с вооружения из-за морального и технического устаревания."
+    }
+  },
+  {
+    "Weapon_Name": "S-256",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Передовая система ПВО с элементами направленной энергии, оптимизированная для арктических условий и находящаяся на стадии испытаний. Её высокая стоимость и ограниченный экспортный потенциал указывают на нишевое, но стратегически важное вооружение для обороны Польши и союзников по НАТО."
+    }
+  },
+  {
+    "Weapon_Name": "M-52",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "support",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "Устаревший северокорейский огнемётный комплекс средней дальности, выводимый из эксплуатации, с ограниченным экспортом и невысокой рыночной стоимостью."
+    }
+  },
+  {
+    "Weapon_Name": "ROKS-308",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "low",
+      "tech_level": "medium",
+      "market_value": "low",
+      "ai_comment": "Устаревшее судно класса OPV на резервном хранении, представляет ограниченную угрозу и ценность."
+    }
+  },
+  {
+    "Weapon_Name": "P-160",
+    "analysis": {
+      "region": "europe",
+      "role": "support",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокотехнологичный самолет радиоэлектронной борьбы 6-го поколения с ограниченным применением, предназначенный для поддержки в пустынных условиях."
+    }
+  },
+  {
+    "Weapon_Name": "M-379",
+    "analysis": {
+      "region": "americas",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Колесный БТР 5-го+ поколения, оптимизированный для холодного климата, с хорошей экспортной активностью и боевым опытом, но без продвинутых систем наведения."
+    }
+  },
+  {
+    "Weapon_Name": "USS-422",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "high",
+      "ai_comment": "Современный многоцелевой фрегат с высокой стоимостью и значительным количеством операторов, предназначенный для обороны прибрежных и морских рубежей в регионе Азиатско-Тихоокеанского региона."
+    }
+  },
+  {
+    "Weapon_Name": "BREM-183",
+    "analysis": {
+      "region": "americas",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Специализированный робот-сапёр 4-го поколения, предназначенный для обезвреживания взрывных устройств в городских условиях. Высокая стоимость и ограниченная эксплуатация в Перу не создают значительной угрозы, но отражают продвинутый технологический уровень в нише поддержки."
+    }
+  },
+  {
+    "Weapon_Name": "INS-308",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Высокотехнологичная ядерная подводная лодка с ограниченным статусом, предназначенная для наступательных операций в прибрежных зонах, с высокой рыночной стоимостью и ограниченным экспортом."
+    }
+  },
+  {
+    "Weapon_Name": "MALE-87",
+    "analysis": {
+      "region": "africa",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Продвинутая высокотехнологичная баражирующая боеприпас 5-го+ поколения с ИИ-наведением, дальностью действия более 6600 км и боевым опытом, что делает её значительным наступательным фактором на африканском рынке."
+    }
+  },
+  {
+    "Weapon_Name": "BMP-225",
+    "analysis": {
+      "region": "africa",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная 5-го+ поколения машина с ПТРК и комплексом активной защиты Trophy, оптимизирована для пустынных условий и находится в стадии испытаний, что указывает на её высокий потенциал и значительные инвестиции."
+    }
+  },
+  {
+    "Weapon_Name": "HOT-80",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокотехнологичная система ПТМ с активной радиолокационной ГСН и ERA, оптимизированная для джунглей, что нехарактерно для европейского ТВД, указывая на универсальность и экспортный потенциал."
+    }
+  },
+  {
+    "Weapon_Name": "VBCI-430",
+    "analysis": {
+      "region": "americas",
+      "role": "defensive",
+      "threat_level": "low",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Устаревший бронетранспортёр 1-го поколения в резерве, с ограниченным экспортом и низкой технологической составляющей, не представляющий значительной угрозы."
+    }
+  },
+  {
+    "Weapon_Name": "CH-466",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Сирийский ударный БПЛА 5-го поколения с технологией роя и возможностями РЭБ, представляющий серьёзную угрозу в морских операциях."
+    }
+  },
+  {
+    "Weapon_Name": "Type-172",
+    "analysis": {
+      "region": "middle-east",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная высокотехнологичная артиллерийская система с мощным вооружением и комплексом активной защиты, предназначенная для ведения наступательных операций в горной местности."
+    }
+  },
+  {
+    "Weapon_Name": "USS-71",
+    "analysis": {
+      "region": "middle-east",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный 4-го поколения эсминец ВМС Омана, оптимизирован для высокогорных условий, с продвинутыми системами ПВО (NERA) и экспортным потенциалом, что указывает на значительную региональную роль."
+    }
+  },
+  {
+    "Weapon_Name": "TB-345",
+    "analysis": {
+      "region": "middle-east",
+      "role": "support",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современный грузовой БПЛА с продвинутыми возможностями координации роя, оптимизированный для прибрежных операций и имеющий высокую стоимость."
+    }
+  },
+  {
+    "Weapon_Name": "K-Proryv",
+    "analysis": {
+      "region": "africa",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Устаревшая система подствольного гранатомёта с ограниченным применением, характерная для вооружений региональных сил Африки."
+    }
+  },
+  {
+    "Weapon_Name": "M-Flanker",
+    "analysis": {
+      "region": "africa",
+      "role": "defensive",
+      "threat_level": "low",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Устаревшая артиллерийская система 1979 года с ограниченными возможностями и отсутствием бронирования, предназначенная для оборонительных операций в горной местности."
+    }
+  },
+  {
+    "Weapon_Name": "ZBD-232",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Бронетранспортёр с ограниченным экспортом и устаревшим вооружением, но с продвинутой защитой и амфибийными возможностями, что делает его ценным для региональных операций."
+    }
+  },
+  {
+    "Weapon_Name": "MALE-240",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "low",
+      "tech_level": "advanced",
+      "market_value": "medium",
+      "ai_comment": "Устаревший, но технологически продвинутый (4-е поколение, автономный ИИ) морской БПЛА, используемый в резерве Португалии для наблюдения и разведки. Низкая угроза из-за отсутствия боевого применения и неэкспортного статуса."
+    }
+  },
+  {
+    "Weapon_Name": "BMP-331",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная бронемашина с противоминной защитой и мощным вооружением, оптимизированная для прибрежных операций и активно эксплуатируемая."
+    }
+  },
+  {
+    "Weapon_Name": "USS-108",
+    "analysis": {
+      "region": "europe",
+      "role": "deterrence",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Устаревшая, но значительная по стоимости и технологиям атомная подводная лодка, бывшая на вооружении UK и экспортировавшаяся. Представляла угрозу в роли стратегического сдерживания в период Холодной войны."
+    }
+  },
+  {
+    "Weapon_Name": "FGM-209",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Сингапурский ПТУР с радиолокационной головкой самонаведения и активной защитой, устаревший по современным меркам, но на момент разработки представлял собой продвинутую систему."
+    }
+  },
+  {
+    "Weapon_Name": "LAV-280",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Польский проект бронемашины с 120-мм пушкой, оптимизирован для горной местности и находится на стадии разработки, что указывает на развитие наступательных возможностей с ограниченным экспортным потенциалом."
+    }
+  },
+  {
+    "Weapon_Name": "DF-330",
+    "analysis": {
+      "region": "europe",
+      "role": "offensive",
+      "threat_level": "high",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Сверхзвуковая крылатая ракета DF-330 с гиперзвуковым маневрированием и прямоточным ВРД (Scramjet), оптимизированная для высотных морских операций, представляет собой высокотехнологичное наступательное вооружение с ограниченным экспортом."
+    }
+  },
+  {
+    "Weapon_Name": "Crotale-159",
+    "analysis": {
+      "region": "americas",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная система ПВО средней дальности с продвинутым 3-канальным наведением, находящаяся на стадии испытаний, что указывает на её потенциальную высокую эффективность для обороны."
+    }
+  },
+  {
+    "Weapon_Name": "RCL-384",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "low",
+      "market_value": "low",
+      "ai_comment": "Устаревшая система огнеметания на резервном хранении, не имеющая доказанного боевого применения и ограниченной эксплуатации, что свидетельствует о низкой актуальности на современном рынке вооружений."
+    }
+  },
+  {
+    "Weapon_Name": "DF-310",
+    "analysis": {
+      "region": "americas",
+      "role": "offensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Усовершенствованная крылатая ракета большой дальности с современными системами наведения, но ограниченная по эксплуатационному статусу и экспортному потенциалу."
+    }
+  },
+  {
+    "Weapon_Name": "Crotale-141",
+    "analysis": {
+      "region": "africa",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная система ПВО 4-го поколения, оптимизированная для прибрежных зон, с высокой стоимостью и экспортным потенциалом, но без боевого подтверждения эффективности."
+    }
+  },
+  {
+    "Weapon_Name": "T-145",
+    "analysis": {
+      "region": "europe",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Продвинутая система специального назначения с направленной энергией и электронным подавлением, предназначенная для обеззараживания и поддержки, но не имеющая боевого опыта."
+    }
+  },
+  {
+    "Weapon_Name": "FIM-39",
+    "analysis": {
+      "region": "europe",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "advanced",
+      "market_value": "high",
+      "ai_comment": "Современная система ПВО 3.5-го поколения с продвинутым 3-диапазонным оптическим наведением, оптимизированная для пустынных условий и находящаяся на стадии испытаний, что указывает на её значительный потенциал и высокую стоимость."
+    }
+  },
+  {
+    "Weapon_Name": "CV-102",
+    "analysis": {
+      "region": "europe",
+      "role": "support",
+      "threat_level": "low",
+      "tech_level": "medium",
+      "market_value": "medium",
+      "ai_comment": "Устаревший инженерный бронеавтомобиль на резервном хранении, предназначенный для поддержки в джунглях, с ограниченным экспортным потенциалом."
+    }
+  },
+  {
+    "Weapon_Name": "RCH-3",
+    "analysis": {
+      "region": "asia-pacific",
+      "role": "defensive",
+      "threat_level": "medium",
+      "tech_level": "medium",
+      "market_value": "high",
+      "ai_comment": "Система противодействия СВУ с ограниченным боевым опытом, оптимизированная для джунглей и имеющая высокую стоимость при ограниченном количестве операторов."
+    }
+  }
+]
